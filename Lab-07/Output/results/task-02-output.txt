@@ -1,0 +1,7 @@
+Value after typing letters: 'abcdefghij'
+Letter keystrokes accepted: True
+Alphabetical input valid: False
+Validation message: Please match the requested format.
+Ten-digit control: Accepted.
+Phone format validation: PASSED.
+Observation: DemoQA lets users type letters and rejects the value at validation.

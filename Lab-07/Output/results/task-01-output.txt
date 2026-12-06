@@ -1,0 +1,7 @@
+First name: Please fill out this field.
+Last name: Please fill out this field.
+Gender: Please select one of these options.
+Mobile number: Please fill out this field.
+First-name border before submission: rgb(222, 226, 230)
+First-name border after submission: rgb(220, 93, 107)
+Verification: PASSED. Required fields blocked the empty submission.

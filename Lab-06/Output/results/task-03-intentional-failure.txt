@@ -1,0 +1,18 @@
+test_page_title (__main__.PageTitleTest.test_page_title) ... Failure screenshot saved: task-03-PageTitleTest-test_page_title-20261206T164120_154992Z.png
+FAIL
+
+======================================================================
+FAIL: test_page_title (__main__.PageTitleTest.test_page_title)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "./Lab-06/Tasks/Task-03/capture_test_failures.py", line 52, in test_page_title
+    self.assertEqual(self.driver.title, self.expected_title)
+AssertionError: 'Example Domain' != 'This title intentionally differs'
+- Example Domain
++ This title intentionally differs
+
+
+----------------------------------------------------------------------
+Ran 1 test in 3.895s
+
+FAILED (failures=1)

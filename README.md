@@ -16,6 +16,8 @@ This repository contains the Software Quality Engineering lab work completed at 
 | [Lab-03](Lab-03/) | Interacting with Form Elements | 4 |
 | [Lab-04](Lab-04/) | Handling Alerts and Pop-ups | 3 |
 | [Lab-05](Lab-05/) | Waiting Mechanisms (Basic) | 3 |
+| [Lab-06](Lab-06/) | Taking Screenshots | 3 |
+| [Lab-07](Lab-07/) | Form Validation | 3 |
 
 ## Run a task
 
