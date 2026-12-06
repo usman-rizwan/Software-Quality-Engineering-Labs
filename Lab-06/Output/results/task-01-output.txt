@@ -1,3 +1,4 @@
 Wikipedia | https://www.wikipedia.org/ | task-01-wikipedia.png
 Welcome to Python.org | https://www.python.org/ | task-01-python.png
-Example Domain | https://example.com/ | task-01-example-domain.png
+GitHub - SeleniumHQ/selenium: A browser automation framework and ecosystem. · GitHub | https://github.com/SeleniumHQ/selenium | task-01-selenium.png
+Final browser output: task-01-output.png

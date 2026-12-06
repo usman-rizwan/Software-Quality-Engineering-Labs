@@ -1,0 +1,44 @@
+test_intentional_error (__main__.PageTitleTest.test_intentional_error) ... Error screenshot saved: task-03-error-test_intentional_error-20261206-165010-936241.png
+ERROR
+
+======================================================================
+ERROR: test_intentional_error (__main__.PageTitleTest.test_intentional_error)
+----------------------------------------------------------------------
+Traceback (most recent call last):
+  File "./Lab-06/Tasks/Task-03/capture_test_failures.py", line 63, in test_intentional_error
+    self.driver.find_element(By.ID, "lab-06-intentionally-missing-element")
+  File "python/selenium/webdriver/remote/webdriver.py", line 1011, in find_element
+    return self.execute(Command.FIND_ELEMENT, {"using": by, "value": value})["value"]
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "python/selenium/webdriver/remote/webdriver.py", line 569, in execute
+    self.error_handler.check_response(response)
+  File "python/selenium/webdriver/remote/errorhandler.py", line 234, in check_response
+    raise exception_class(message, screen, stacktrace)
+selenium.common.exceptions.NoSuchElementException: Message: no such element: Unable to locate element: {"method":"css selector","selector":"[id="lab-06-intentionally-missing-element"]"}
+  (Session info: chrome-headless-shell=136.0.7103.25); For documentation on this error, please visit: https://www.selenium.dev/documentation/webdriver/troubleshooting/errors#nosuchelementexception
+Stacktrace:
+#0 0x5615f1582e8a <unknown>
+#1 0x5615f1023100 <unknown>
+#2 0x5615f1074af0 <unknown>
+#3 0x5615f1074ce1 <unknown>
+#4 0x5615f10c2fb4 <unknown>
+#5 0x5615f109a4ed <unknown>
+#6 0x5615f10c03b0 <unknown>
+#7 0x5615f109a293 <unknown>
+#8 0x5615f1066dbb <unknown>
+#9 0x5615f1067a21 <unknown>
+#10 0x5615f1547e2b <unknown>
+#11 0x5615f154bd1a <unknown>
+#12 0x5615f152ed52 <unknown>
+#13 0x5615f154c894 <unknown>
+#14 0x5615f1513bbf <unknown>
+#15 0x5615f1570cb8 <unknown>
+#16 0x5615f1570e96 <unknown>
+#17 0x5615f1581cf6 <unknown>
+#18 0x7f469c3d58bb <unknown>
+
+
+----------------------------------------------------------------------
+Ran 1 test in 7.984s
+
+FAILED (errors=1)

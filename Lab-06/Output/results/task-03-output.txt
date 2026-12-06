@@ -1,6 +1,6 @@
 test_page_title (__main__.PageTitleTest.test_page_title) ... ok
 
 ----------------------------------------------------------------------
-Ran 1 test in 4.262s
+Ran 1 test in 9.464s
 
 OK

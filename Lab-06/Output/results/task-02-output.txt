@@ -1,1 +1,2 @@
-Captured header.main-header from https://www.python.org/ as task-02-python-header.png
+Full browser viewport: task-02-output.png
+Captured header.main-header from https://www.python.org/ as task-02-header-element.png

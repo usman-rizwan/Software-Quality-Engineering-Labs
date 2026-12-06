@@ -7,7 +7,7 @@ SCREENSHOTS = Path(__file__).resolve().parents[2] / "Output" / "screenshots"
 WEBSITES = {
     "wikipedia": ("https://www.wikipedia.org/", "Wikipedia"),
     "python": ("https://www.python.org/", "Python.org"),
-    "example-domain": ("https://example.com/", "Example Domain"),
+    "selenium": ("https://github.com/SeleniumHQ/selenium", "Selenium"),
 }
 
 
@@ -18,7 +18,9 @@ def main():
         wait = WebDriverWait(driver, 15)
         for name, (url, expected_title) in WEBSITES.items():
             driver.get(url)
-            wait.until(lambda browser: browser.execute_script("return document.readyState") == "complete")
+            wait.until(lambda browser: browser.execute_script(
+                "return document.readyState === 'complete' && document.fonts.status === 'loaded';"
+            ))
             if expected_title not in driver.title:
                 raise AssertionError(f"Unexpected title at {url}: {driver.title!r}")
 
@@ -26,6 +28,11 @@ def main():
             if not driver.save_screenshot(str(path)):
                 raise OSError(f"Could not save screenshot: {path}")
             print(f"{driver.title} | {driver.current_url} | {path.name}")
+
+        output = SCREENSHOTS / "task-01-output.png"
+        if not driver.save_screenshot(str(output)):
+            raise OSError(f"Could not save screenshot: {output}")
+        print(f"Final browser output: {output.name}")
 
 
 if __name__ == "__main__":
