@@ -1,0 +1,8 @@
+=== Exercise 3: Registration Form Basics ===
+First Name : Ali
+Last Name : Ahmed
+Email : ali.ahmed@example.com
+Mobile : 0312345678
+Gender : Male selected = True
+Verification: PASSED
+Browser closed.

@@ -1,0 +1,9 @@
+=== Exercise 4: Checkbox State Verification ===
+Checkbox : Sports (hobbies-checkbox-1)
+Initial state (is_selected): False
+After first click : True
+State changed after click : True
+After second click : False
+Returned to original state : True
+Verification: PASSED
+Browser closed.

@@ -1,0 +1,18 @@
+=== Exercise 3: Implicit vs Explicit Wait Comparison ===
+Implicit wait — enableAfter
+Located in 0.01 seconds (enabled: False)
+Implicit wait — visibleAfter
+Located in 5.03 seconds
+Explicit wait — enableAfter clickable
+Located in 5.24 seconds (enabled: True)
+Explicit wait — visibleAfter visible
+Located in 5.14 seconds
+Comparison:
+Implicit wait found enableAfter immediately because the
+element was already in the DOM, but it was still disabled.
+Explicit wait with element_to_be_clickable waited until
+that button became enabled (about 5 seconds). For
+visibleAfter, which is added to the page only after the
+delay, both implicit and explicit waits took about
+five seconds.
+Browser closed.

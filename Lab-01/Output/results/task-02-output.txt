@@ -1,0 +1,6 @@
+Title: Google
+Title: W3Schools Online Web Tutorials
+Title: Tpoint Tech - Free Online Tutorials
+After Back Title: W3Schools Online Web Tutorials
+After Back Title: Google
+After Forward Title: W3Schools Online Web Tutorials

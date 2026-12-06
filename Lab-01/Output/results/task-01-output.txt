@@ -1,0 +1,9 @@
+Title: Sindh Madressatul Islam University
+Current URL: https://smiu.edu.pk/
+Title: Saylani IT Training – IT Education in Pakistan
+Current URL: https://www.saylaniit.com/
+Title: Welcome to Python.org
+Current URL: https://www.python.org/
+After Back Title: Saylani IT Training – IT Education in Pakistan
+After Back Title: Sindh Madressatul Islam University
+After Forward Title: Saylani IT Training – IT Education in Pakistan

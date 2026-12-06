@@ -1,0 +1,4 @@
+1. [By.ID] Successfully located username field. Tag: input | ID: username
+2. [By.NAME] Successfully located username field. Name: username
+3. [By.CSS SELECTOR] Successfully located username field. Type: text
+4, [By.XPATH] Successfully located username field. Placeholder/Aria: text

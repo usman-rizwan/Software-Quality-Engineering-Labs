@@ -1,0 +1,5 @@
+Implicit wait for enableAfter presence: 0.01 s (enabled: False)
+Implicit wait for visibleAfter presence: 5.01 s
+Explicit wait for enableAfter clickability: 5.26 s (enabled: True)
+Explicit wait for visibleAfter visibility: 5.10 s
+Implicit waits look for DOM presence. Explicit waits can check visibility or clickability.

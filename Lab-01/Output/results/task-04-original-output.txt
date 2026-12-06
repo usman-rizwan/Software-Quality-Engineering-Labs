@@ -1,0 +1,7 @@
+First Site Title : Sindh Madressatul Islam University
+First Site URL : https://smiu.edu.pk/
+Second Site Title : Home - Government Polytechnic Institute Boys landhi
+Second Site URL : https://gpilandhi.com/
+After Back Current Title : Sindh Madressatul Islam University
+After Forward Current Title : Home - Government Polytechnic Institute Boys landhi
+After Refresh Current Title : Home - Government Polytechnic Institute Boys landhi

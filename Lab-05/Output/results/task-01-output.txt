@@ -1,0 +1,3 @@
+Button text: Visible After 5 Seconds
+Button visible: True
+Time to locate: 5.02 seconds

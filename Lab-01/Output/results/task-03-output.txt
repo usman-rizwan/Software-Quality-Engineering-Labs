@@ -1,0 +1,3 @@
+Title before refresh: Welcome to Python.org
+Title after refresh: Welcome to Python.org
+The title remained the same before and after refresh.

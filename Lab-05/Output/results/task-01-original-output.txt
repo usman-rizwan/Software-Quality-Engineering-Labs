@@ -1,0 +1,5 @@
+=== Exercise 1: Implicit Wait ===
+Button text: Will enable 5 seconds
+Button enabled: False
+Time to locate: 0.01 seconds
+Browser closed.

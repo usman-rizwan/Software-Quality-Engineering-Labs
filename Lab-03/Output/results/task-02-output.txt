@@ -1,0 +1,5 @@
+Checkbox: Sports (hobbies-checkbox-1)
+Initial state: False
+After first click: True
+After second click: False
+Verification: PASSED

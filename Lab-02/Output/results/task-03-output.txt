@@ -1,0 +1,13 @@
+Total input elements of type 'text' found: 12
+Input #1 -> id="tnb-google-search-input", name="None", value="None"
+Input #2 -> id="filter-tutorials-input", name="None", value="None"
+Input #3 -> id="filter-references-input", name="None", value="None"
+Input #4 -> id="filter-exercises-input", name="None", value="None"
+Input #5 -> id="filter-certified-input", name="None", value="None"
+Input #6 -> id="filter-services-input", name="None", value="None"
+Input #7 -> id="fname", name="fname", value="John"
+Input #8 -> id="lname", name="lname", value="Doe"
+Input #9 -> id="None", name="fname", value="None"
+Input #10 -> id="None", name="lname", value="None"
+Input #11 -> id="None", name="firstname", value="John"
+Input #12 -> id="None", name="lastname", value="Doe"

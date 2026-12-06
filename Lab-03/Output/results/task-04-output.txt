@@ -1,0 +1,5 @@
+Initially selected: Please select an option
+After selecting by visible text: Option 1
+After selecting by index: Option 2
+After selecting by value: Option 1
+Verification: PASSED

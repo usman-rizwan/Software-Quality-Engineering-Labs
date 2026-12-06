@@ -1,0 +1,22 @@
+=== Exercise 5: Radio Button Selection ===
+Initial states:
+Male is_selected(): False
+Female is_selected(): False
+Other is_selected(): False
+Number selected in group: 0
+After selecting Male:
+Male is_selected(): True
+Female is_selected(): False
+Other is_selected(): False
+Number selected in group: 1
+Male verified selected : True
+After selecting Female:
+Male is_selected(): False
+Female is_selected(): True
+Other is_selected(): False
+Number selected in group: 1
+Only one option selected : True
+Verification: PASSED
+Browser closed.
+Page 7
+Software Quality Engineering • Lab 03: Interacting with Form Elements

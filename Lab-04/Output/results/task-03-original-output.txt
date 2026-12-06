@@ -1,0 +1,4 @@
+=== Exercise 3: Prompt Dialog ===
+Prompt message: Please enter your name
+Prompt response: You entered MUHAMMAD USMAN
+Browser closed.

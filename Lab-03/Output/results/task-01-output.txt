@@ -1,0 +1,6 @@
+First Name: Ali
+Last Name: Ahmed
+Email: ali.ahmed@example.com
+Mobile: 0312345678
+Male selected: True
+Verification: PASSED

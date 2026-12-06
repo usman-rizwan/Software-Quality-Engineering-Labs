@@ -1,0 +1,4 @@
+=== Exercise 2: Confirm Dialog ===
+Confirm text: Do you confirm action?
+Page result: You selected Cancel
+Browser closed.

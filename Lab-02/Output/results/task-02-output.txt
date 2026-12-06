@@ -1,0 +1,4 @@
+[id] Located username field (input).
+[name] Located username field (input).
+[css selector] Located username field (input).
+[xpath] Located username field (input).

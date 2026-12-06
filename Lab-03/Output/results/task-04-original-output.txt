@@ -1,0 +1,8 @@
+=== Exercise 6: Dropdown Selection ===
+Dropdown ID : dropdown
+Initially selected: Please select an option (value = )
+After select_by_visible_text('Option 1'): Option 1 (value = 1)
+After select_by_index(2) : Option 2 (value = 2)
+After select_by_value('1') : Option 1 (value = 1)
+Verification: PASSED
+Browser closed.

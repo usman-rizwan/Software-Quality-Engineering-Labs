@@ -1,0 +1,4 @@
+=== Exercise 1: Simple Alert ===
+Alert text: You clicked a button
+Alert accepted.
+Browser closed.

@@ -1,0 +1,10 @@
+Title Sindh Madressatul Islam University
+Current Url https://smiu.edu.pk/
+Title Saylani Mass IT Training - IT Education in Pakistan
+Current Url https://www.saylanimit.com/
+Title Home - Government Polytechnic Institute Boys landhi
+Current Url https://gpilandhi.com/
+After Back Title Saylani Mass IT Training - IT Education in Pakistan
+After Back Title Sindh Madressatul Islam University
+After Forward Title Saylani Mass IT Training - IT Education in Pakistan
+After Forware Title Home - Government Polytechnic Institute Boys landhi

@@ -1,0 +1,7 @@
+First Site Title: Sindh Madressatul Islam University
+First Site URL: https://smiu.edu.pk/
+Second Site Title: Welcome to Python.org
+Second Site URL: https://www.python.org/
+After Back Current Title: Sindh Madressatul Islam University
+After Forward Current Title: Welcome to Python.org
+After Refresh Current Title: Welcome to Python.org

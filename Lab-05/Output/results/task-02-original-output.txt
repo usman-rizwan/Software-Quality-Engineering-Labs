@@ -1,0 +1,5 @@
+=== Exercise 2: Explicit Wait ===
+Enable-after button clicked: Will enable 5 seconds
+Color change element visible: Color Change
+Visible-after button clicked: Visible After 5 Seconds
+Browser closed.

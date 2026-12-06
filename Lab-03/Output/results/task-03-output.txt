@@ -1,0 +1,4 @@
+Initial states: {'Male': False, 'Female': False, 'Other': False}
+After selecting Male: {'Male': True, 'Female': False, 'Other': False}
+After selecting Female: {'Male': False, 'Female': True, 'Other': False}
+Verification: PASSED
